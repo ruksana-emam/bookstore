@@ -1,0 +1,50 @@
+npm init -y   ---used to quickly create a default package.json file for your Node.js project without asking any setup questions.
+create index.js file
+npm i express
+import express
+create a server using express
+install cors --used to quickly create a default package.json file for your Node.js project without asking any setup questions.
+import cors
+allow the server to use cors
+allow the server to use express.json middlware
+declare a port
+tell the server to listen to the port
+
+
+-----------------------------------------
+
+install nodemon
+
+
+mvc archi--model(db rep--each colletion has each model) 
+view(react) controller(logics)
+
+jwt-
+
+React (Frontend)
+   ↓  axios POST /registerUser
+Express Router
+   ↓  (calls controller)
+Controller (userController.js)
+   ↓  interacts with
+Model (userModel.js)
+   ↓  saves/fetches data from
+MongoDB Database
+   ↑  returns data to controller
+Controller → sends res.json() → Frontend
+
+
+
+2 types of export---default export and named export
+
+ jwtsecret key---password for the server that only your backend should know.The server uses the secret key to lock the token.
+ jwt.verify(token, secretKey)  
+ 
+ It can be any long string because:
+
+longer = safer
+
+random = safer
+
+//can be used istead of node.js
+node --watch index.js
